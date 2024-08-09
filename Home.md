@@ -1,1 +1,1 @@
-Welcome to the Business wiki!
+## Welcome to the Business wiki!
